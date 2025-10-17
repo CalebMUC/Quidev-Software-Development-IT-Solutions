@@ -1,0 +1,1 @@
+import { Navigation } from "@/components/navigation"; import { Footer } from "@/components/footer"; export default function ContactPage() { return (<div><Navigation /><div className="pt-24 px-4"><h1>Contact Us</h1></div><Footer /></div>); }
